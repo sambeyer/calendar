@@ -2,18 +2,6 @@
 # Each photo's SHA-256, pixel size, colour profile and EXIF orientation.
 year: 2027
 photos:
-- file: 1P2A6049.jpg
-  sha256: af822db7462a1ebb8680339b5a029edc7d65e9d93c3339638bd15cbd14991006
-  width: 4796
-  height: 3392
-  colour_profile: sRGB IEC61966-2.1
-  orientation: 1
-- file: IMG_1096.jpg
-  sha256: fe322a7a3325196f38bd2e9b38d4846d3dae23f693d112d84535cc9e1f835ef8
-  width: 3263
-  height: 2308
-  colour_profile: sRGB IEC61966-2.1
-  orientation: 1
 - file: IMG_1542.jpg
   sha256: 451e72fec4250acdbb2b48f6dffe3e7a864ca16ac03afcd7556ada93fdd6604c
   width: 3664
@@ -24,18 +12,6 @@ photos:
   sha256: e5a7a4314471c12769f1b7b83e5a5344f380947e5192514afc2888710d735229
   width: 4550
   height: 3218
-  colour_profile: sRGB IEC61966-2.1
-  orientation: 1
-- file: IMG_2058.jpg
-  sha256: ed063346fd9aa0f89afb891198f527fbe444d674c563ba4aa4949d2f9f7676fe
-  width: 5164
-  height: 3652
-  colour_profile: sRGB IEC61966-2.1
-  orientation: 1
-- file: IMG_2216.jpg
-  sha256: 4d1fd0ab20e8b275a1590de0897132494ad1ecc2cbcd952f5e535ba467219b5d
-  width: 5437
-  height: 3845
   colour_profile: sRGB IEC61966-2.1
   orientation: 1
 - file: IMG_4385.jpg
@@ -74,15 +50,39 @@ photos:
   height: 4672
   colour_profile: null
   orientation: 1
-- file: _DSC6819.jpg
-  sha256: 4db0f62686cd9774f39a5b1c9c46f7eb7205c73b0e7a7a9bad7d8013390c49fa
-  width: 4571
-  height: 3233
-  colour_profile: sRGB IEC61966-2.1
-  orientation: 1
 - file: _DSC6969 with text.jpg
   sha256: b93bd476c9f7056ad6b11eea2f1d81325ae9c323e9cd284d435fd453552a73a8
   width: 3348
   height: 2368
   colour_profile: null
+  orientation: 1
+- file: updated 2026-12-09/1P2A6049.jpg
+  sha256: 8a0fe51aedca85dd161406f42a54bfb76c72d6f576b6ee37930656de66bdfb54
+  width: 4796
+  height: 3392
+  colour_profile: sRGB IEC61966-2.1
+  orientation: 1
+- file: updated 2026-12-09/IMG_1096.jpg
+  sha256: ec9682d7a60a0dc68d94f55f32a56602bab2cd35bf89f333fcbf0a8390a97d7f
+  width: 3356
+  height: 2373
+  colour_profile: sRGB IEC61966-2.1
+  orientation: 1
+- file: updated 2026-12-09/IMG_2058.jpg
+  sha256: 452dbdbe12a1236cd92bbcbebd2a939f1510fabcb16105e6784b8be502f90167
+  width: 5164
+  height: 3652
+  colour_profile: sRGB IEC61966-2.1
+  orientation: 1
+- file: updated 2026-12-09/IMG_2216.jpg
+  sha256: afa174520c686e6cff4ff63443120f2ef3462d2a0beece39de4c1b086eb99eb6
+  width: 5437
+  height: 3845
+  colour_profile: sRGB IEC61966-2.1
+  orientation: 1
+- file: updated 2026-12-09/_DSC6819.jpg
+  sha256: e2f11db6b17b0ed69657ab961f6c67e12864e3a8ba221dfec9d609d2184d33f2
+  width: 4571
+  height: 3233
+  colour_profile: sRGB IEC61966-2.1
   orientation: 1
